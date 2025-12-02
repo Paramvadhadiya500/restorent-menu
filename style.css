@@ -1,0 +1,140 @@
+/* Color Theme */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #F3E2C7;
+    color: #3B2F2F;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 26px;
+    background: #4A3026;
+    color: white;
+}
+
+.logo {
+    margin: 0;
+    font-size: 34px;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    margin-top: 5px;
+    font-size: 15px;
+    color: #EAD7B6;
+}
+
+/* CATEGORY BOXES */
+.category-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 22px;
+}
+
+.category-card {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #3B2F2F;
+    font-size: 18px;
+    font-weight: 600;
+    border: 2px solid transparent;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+.category-card:hover {
+    border-color: #5A4633;
+    transform: translateY(-3px);
+}
+
+/* ITEM LIST */
+.item-list {
+    padding: 20px;
+}
+
+.item-card {
+    background: white;
+    padding: 16px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+
+.item-img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.item-info h3 {
+    margin: 8px 0 3px;
+    font-size: 20px;
+    color: #2E2A26;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #5A4633;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.btn-3d {
+    flex: 1;
+    background: #4A3026;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+}
+
+.btn-ar {
+    flex: 1;
+    background: #EAD7B6;
+    color: #3B2F2F;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* 3D VIEW MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 700px;
+    height: 500px;
+}
+
+.close {
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+model-viewer {
+    width: 100%;
+    height: 100%;
+}
