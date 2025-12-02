@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Café Items</title>
-    <link rel="stylesheet" href="style.css">
+    
 
     <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+ <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -23,12 +24,20 @@
     <div class="modal-content">
         <span class="close" onclick="close3D()">&times;</span>
 
-        <model-viewer id="modelViewer"
-            src=""
-            auto-rotate
-            camera-controls
-            ar>
-        </model-viewer>
+      
+<model-viewer id="modelViewer"
+    src=""
+    ios-src=""
+    auto-rotate
+    camera-controls
+    ar
+    ar-modes="scene-viewer quick-look webxr"
+   
+    scale="0.3 0.3 0.3"
+     exposure="1"
+>
+</model-viewer>
+
     </div>
 </div>
 
